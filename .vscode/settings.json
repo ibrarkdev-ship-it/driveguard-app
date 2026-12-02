@@ -1,0 +1,6 @@
+{
+  "java.project.sourcePaths": ["app/src", "build/gen"],
+  "java.project.referencedLibraries": ["/home/bilal/Android/Sdk/platforms/android-36/android.jar"],
+  "java.project.outputPath": "build/vscode",
+  "files.exclude": { "build/res": true, "build/dex": true, "build/classes": true, "build/vscode": true }
+}

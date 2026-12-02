@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/page_settings"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:overScrollMode="never"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Settings"
+            android:textColor="@color/text"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- raspberry pi -->
+        <LinearLayout style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="vertical">
+            <TextView style="@style/CardTitle" android:text="SYSTEM CONTROL (FIREBASE)" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="System PIN (same as [control] pin on the Pi)" android:textColor="@color/muted" android:textSize="12sp" />
+            <EditText android:id="@+id/in_pin" style="@style/Input" android:inputType="numberPassword" />
+            <TextView android:id="@+id/pi_detail" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:textColor="@color/muted" android:textSize="12sp" />
+            <Button android:id="@+id/btn_save_pi" style="@style/PrimaryButton" android:layout_marginTop="10dp" android:text="Save PIN" />
+        </LinearLayout>
+
+        <!-- alerts -->
+        <LinearLayout style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="vertical">
+            <TextView style="@style/CardTitle" android:text="ALERTS" />
+            <Switch android:id="@+id/sw_popup" style="@style/SettingSwitch" android:text="Pop-up alert in the app" />
+            <Switch android:id="@+id/sw_notify" style="@style/SettingSwitch" android:text="Phone notification + sound" />
+            <Switch android:id="@+id/sw_vibrate" style="@style/SettingSwitch" android:text="Vibration" />
+            <Switch android:id="@+id/sw_background" style="@style/SettingSwitch" android:text="Keep watching in background" />
+            <Button android:id="@+id/btn_test" style="@style/OutlineButton" android:layout_marginTop="8dp" android:text="🧪  Test alert" />
+        </LinearLayout>
+
+        <!-- cloud connection (read-only) -->
+        <LinearLayout style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="vertical">
+            <TextView style="@style/CardTitle" android:text="CLOUD CONNECTION" />
+            <TextView android:id="@+id/link_detail" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textColor="@color/muted" android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- about -->
+        <LinearLayout style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="vertical">
+            <TextView style="@style/CardTitle" android:text="ABOUT" />
+            <TextView android:id="@+id/about" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:lineSpacingExtra="3dp" android:textColor="@color/muted" android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
